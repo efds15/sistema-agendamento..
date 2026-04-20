@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Aulas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="menu">
+  <a href="index.html">Usuários</a>
+  <a href="turmas.html">Turmas</a>
+  <a href="aulas.html">Aulas</a>
+</nav>
+
+<div class="container">
+  <h2>Cadastro de Aula</h2>
+
+  <form id="formAula">
+    <input type="hidden" id="aulaId">
+
+    <input type="text" id="disciplina" placeholder="Disciplina">
+
+    <select id="aulaNumero">
+      <option value="1">1ª Aula</option>
+      <option value="2">2ª Aula</option>
+      <option value="3">3ª Aula</option>
+      <option value="4">4ª Aula</option>
+      <option value="5">5ª Aula</option>
+      <option value="6">6ª Aula</option>
+      <option value="7">7ª Aula</option>
+      <option value="8">8ª Aula</option>
+      <option value="9">9ª Aula</option>
+    </select>
+
+    <select id="ambiente">
+      <option>Sala</option>
+      <option>Laboratório</option>
+      <option>Biblioteca</option>
+    </select>
+
+    <input type="text" id="equipamentoAula" placeholder="Equipamento">
+
+    <button type="submit">Salvar</button>
+  </form>
+</div>
+
+<div class="container">
+  <h2>Aulas</h2>
+  <ul id="listaAulas"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
